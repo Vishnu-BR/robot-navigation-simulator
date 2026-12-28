@@ -1,0 +1,3 @@
+algorithm,scenario,path_length,runtime_ms,nodes_explored,collisions,replans,success
+A*,static_random_seed_7,16,0.141,56,0,0,True
+Dijkstra,static_random_seed_7,16,0.135,68,0,0,True
