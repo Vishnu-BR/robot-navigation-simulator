@@ -1,5 +1,9 @@
 # Autonomous Robot Navigation Simulator
 
+**Status — In progress**
+
+The navigation algorithms and dynamic replanning demo are working. The [technical writeup](report/technical_writeup.md) still needs content, and the [demo video link](demos/demo_video_link.txt) is pending.
+
 Watch a robot find a route through an 8 × 10 grid, then compare how much work three planners do to reach the same goal. A second scenario blocks the route after the robot takes three steps and asks A* to find a way around the new obstacle.
 
 ## How to run
